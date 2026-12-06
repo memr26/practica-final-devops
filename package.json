@@ -1,0 +1,19 @@
+{
+  "name": "practica-final-devops",
+  "version": "1.0.0",
+  "description": "Aplicacion web Hola Mundo con CI/CD en GitHub Actions, Docker Hub y Render",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest"
+  },
+  "author": "Maria Emilia Mancebo Ramirez",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
